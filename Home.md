@@ -1,7 +1,7 @@
 Welcome to the vim wiki!
 ------------------------
-* SecureCRT右键粘贴异常（出现VISUAL BLOCK）<br>
-解决办法：
+SecureCRT右键粘贴异常（出现VISUAL BLOCK）<br>
+> 解决办法：
 1. 在当前用户home目录创建文件：`.vimrc`(若有则无需创建)<br>
 2. 在.vimrc中添加：`set mouse=nv`<br>
 
